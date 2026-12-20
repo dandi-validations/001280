@@ -1,0 +1,315 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1.sif to /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-20T12:53:59+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-20T12:53:59+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0: dandi validate (streaming) of Dandiset 001280 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001280 --output ./derivatives bash './code/run.sh' '.' '001280' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001280/draft/dandiset.yaml?versionId=h6fM2pGSP0c8ZIYJjKTESlObTNwYh0LO'"...
+2026-12-20T12:53:59+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.2.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 001280 from its S3 manifest ===
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-pippin/sub-pippin_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-arthur/sub-arthur_ses-arthur-20220315_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-arthur/sub-arthur_ses-arthur-20220317_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-arthur/sub-arthur_ses-arthur-20220316_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-arthur/sub-arthur_ses-arthur-20220318_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-arthur/sub-arthur_ses-arthur-20220319_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-arthur/sub-arthur_ses-arthur-20220320_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-arthur/sub-arthur_ses-arthur-20220323_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-arthur/sub-arthur_ses-arthur-20220321_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-arthur/sub-arthur_ses-arthur-20220324_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-arthur/sub-arthur_ses-arthur-20220322_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-arthur/sub-arthur_ses-arthur-20220325_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-arthur/sub-arthur_ses-arthur-20220326_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-arthur/sub-arthur_ses-arthur-20220327_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-arthur/sub-arthur_ses-arthur-20220328_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-arthur/sub-arthur_ses-arthur-20220329_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-arthur/sub-arthur_ses-arthur-20220330_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-arthur/sub-arthur_ses-arthur-20220331_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-arthur/sub-arthur_ses-arthur-20220401_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-arthur/sub-arthur_ses-arthur-20220403_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-arthur/sub-arthur_ses-arthur-20220402_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-arthur/sub-arthur_ses-arthur-20220404_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-ginny/sub-ginny_ses-ginny-20211023_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-ginny/sub-ginny_ses-ginny-20211024_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-ginny/sub-ginny_ses-ginny-20211025_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-ginny/sub-ginny_ses-ginny-20211026_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-ginny/sub-ginny_ses-ginny-20211029_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-ginny/sub-ginny_ses-ginny-20211028_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-ginny/sub-ginny_ses-ginny-20211027_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-ginny/sub-ginny_ses-ginny-20211030_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-ginny/sub-ginny_ses-ginny-20211031_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-ginny/sub-ginny_ses-ginny-20211101_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-ginny/sub-ginny_ses-ginny-20211102_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-ginny/sub-ginny_ses-ginny-20211103_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-ginny/sub-ginny_ses-ginny-20211104_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-ginny/sub-ginny_ses-ginny-20211105_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-ginny/sub-ginny_ses-ginny-20211107_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-ginny/sub-ginny_ses-ginny-20211106_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-ginny/sub-ginny_ses-ginny-20211108_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-molly/sub-molly_ses-molly-20220315_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-ginny/sub-ginny_ses-ginny-20211110_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-ginny/sub-ginny_ses-ginny-20211109_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-ginny/sub-ginny_ses-ginny-20211111_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-ginny/sub-ginny_ses-ginny-20211112_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-ginny/sub-ginny_ses-ginny-20211113_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-molly/sub-molly_ses-molly-20220316_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-molly/sub-molly_ses-molly-20220317_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-molly/sub-molly_ses-molly-20220318_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-molly/sub-molly_ses-molly-20220319_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-molly/sub-molly_ses-molly-20220321_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-molly/sub-molly_ses-molly-20220322_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-molly/sub-molly_ses-molly-20220320_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-molly/sub-molly_ses-molly-20220323_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-molly/sub-molly_ses-molly-20220324_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-molly/sub-molly_ses-molly-20220325_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-molly/sub-molly_ses-molly-20220327_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-molly/sub-molly_ses-molly-20220326_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-molly/sub-molly_ses-molly-20220329_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-molly/sub-molly_ses-molly-20220328_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-molly/sub-molly_ses-molly-20220330_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-molly/sub-molly_ses-molly-20220331_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-molly/sub-molly_ses-molly-20220401_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-molly/sub-molly_ses-molly-20220403_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-molly/sub-molly_ses-molly-20220402_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-molly/sub-molly_ses-molly-20220404_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-pippin/sub-pippin_ses-pippin-20210519_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-pippin/sub-pippin_ses-pippin-20210521_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-pippin/sub-pippin_ses-pippin-20210523_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-pippin/sub-pippin_ses-pippin-20210520_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-pippin/sub-pippin_ses-pippin-20210524_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-pippin/sub-pippin_ses-pippin-20210526_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-pippin/sub-pippin_ses-pippin-20210527_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-pippin/sub-pippin_ses-pippin-20210525_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-pippin/sub-pippin_ses-pippin-20210528_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-tonks/sub-tonks_ses-tonks-20211023_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-tonks/sub-tonks_ses-tonks-20211024_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-tonks/sub-tonks_ses-tonks-20211025_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-tonks/sub-tonks_ses-tonks-20211026_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-tonks/sub-tonks_ses-tonks-20211027_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-tonks/sub-tonks_ses-tonks-20211028_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-tonks/sub-tonks_ses-tonks-20211029_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-tonks/sub-tonks_ses-tonks-20211030_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-tonks/sub-tonks_ses-tonks-20211113_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-tonks/sub-tonks_ses-tonks-20211105_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-tonks/sub-tonks_ses-tonks-20211108_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-tonks/sub-tonks_ses-tonks-20211109_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-tonks/sub-tonks_ses-tonks-20211111_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-tonks/sub-tonks_ses-tonks-20211110_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-tonks/sub-tonks_ses-tonks-20211112_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-ron/sub-ron_ses-ron-20210811_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-ron/sub-ron_ses-ron-20210812_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-ron/sub-ron_ses-ron-20210814_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-ron/sub-ron_ses-ron-20210813_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-ron/sub-ron_ses-ron-20210817_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-ron/sub-ron_ses-ron-20210816_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-ron/sub-ron_ses-ron-20210820_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-ron/sub-ron_ses-ron-20210819_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-ron/sub-ron_ses-ron-20210818_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-ron/sub-ron_ses-ron-20210821_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-ron/sub-ron_ses-ron-20210822_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-ron/sub-ron_ses-ron-20210824_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-ron/sub-ron_ses-ron-20210823_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-ron/sub-ron_ses-ron-20210830_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-ron/sub-ron_ses-ron-20210826_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-ron/sub-ron_ses-ron-20210825_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-ron/sub-ron_ses-ron-20210827_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-ron/sub-ron_ses-ron-20210829_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-ron/sub-ron_ses-ron-20210828_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-ron/sub-ron_ses-ron-20210901_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-ron/sub-ron_ses-ron-20210831_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-ron/sub-ron_ses-ron-20210902_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-tonks/sub-tonks_ses-tonks-20211101_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-tonks/sub-tonks_ses-tonks-20211031_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-tonks/sub-tonks_ses-tonks-20211103_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-tonks/sub-tonks_ses-tonks-20211102_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-tonks/sub-tonks_ses-tonks-20211104_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-tonks/sub-tonks_ses-tonks-20211107_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-tonks/sub-tonks_ses-tonks-20211106_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-molly/sub-molly_ses-molly-20220314_behavior+ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001280/sub-arthur/sub-arthur_behavior+ecephys+image.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 120)
+Registered 120 of 120 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 001280 (--missing-file-content=stream, -J 8) ===
+2026-12-20 12:54:08,383 [    INFO] Validating 120 files
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:630: UserWarning: Schema conflict(s) detected in namespace 'ndx-franklab-novela': 
+ ndx-franklab-novela defines CameraDevice.model as an attribute (dtype: text) while the core schema defines it as a link to DeviceModel. 
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:630: UserWarning: Schema conflict(s) detected in namespace 'ndx-franklab-novela': 
+ ndx-franklab-novela defines CameraDevice.model as an attribute (dtype: text) while the core schema defines it as a link to DeviceModel. 
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:630: UserWarning: Schema conflict(s) detected in namespace 'ndx-franklab-novela': 
+ ndx-franklab-novela defines CameraDevice.model as an attribute (dtype: text) while the core schema defines it as a link to DeviceModel. 
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:630: UserWarning: Schema conflict(s) detected in namespace 'ndx-franklab-novela': 
+ ndx-franklab-novela defines CameraDevice.model as an attribute (dtype: text) while the core schema defines it as a link to DeviceModel. 
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:630: UserWarning: Schema conflict(s) detected in namespace 'ndx-franklab-novela': 
+ ndx-franklab-novela defines CameraDevice.model as an attribute (dtype: text) while the core schema defines it as a link to DeviceModel. 
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:630: UserWarning: Schema conflict(s) detected in namespace 'ndx-franklab-novela': 
+ ndx-franklab-novela defines CameraDevice.model as an attribute (dtype: text) while the core schema defines it as a link to DeviceModel. 
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:630: UserWarning: Schema conflict(s) detected in namespace 'ndx-franklab-novela': 
+ ndx-franklab-novela defines CameraDevice.model as an attribute (dtype: text) while the core schema defines it as a link to DeviceModel. 
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:630: UserWarning: Schema conflict(s) detected in namespace 'ndx-franklab-novela': 
+ ndx-franklab-novela defines CameraDevice.model as an attribute (dtype: text) while the core schema defines it as a link to DeviceModel. 
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+2026-12-20 12:54:30,194 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:54:30,798 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:54:32,679 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:54:32,944 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:54:33,349 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:54:33,378 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:54:33,497 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:54:33,502 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:630: UserWarning: Schema conflict(s) detected in namespace 'ndx-franklab-novela': 
+ ndx-franklab-novela defines CameraDevice.model as an attribute (dtype: text) while the core schema defines it as a link to DeviceModel. 
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:630: UserWarning: Schema conflict(s) detected in namespace 'ndx-franklab-novela': 
+ ndx-franklab-novela defines CameraDevice.model as an attribute (dtype: text) while the core schema defines it as a link to DeviceModel. 
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1630: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "unknown2" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1630: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "unknown" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1630: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "unknown2" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1630: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "unknown" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:630: UserWarning: Schema conflict(s) detected in namespace 'ndx-franklab-novela': 
+ ndx-franklab-novela defines CameraDevice.model as an attribute (dtype: text) while the core schema defines it as a link to DeviceModel. 
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:630: UserWarning: Schema conflict(s) detected in namespace 'ndx-franklab-novela': 
+ ndx-franklab-novela defines CameraDevice.model as an attribute (dtype: text) while the core schema defines it as a link to DeviceModel. 
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:630: UserWarning: Schema conflict(s) detected in namespace 'ndx-franklab-novela': 
+ ndx-franklab-novela defines CameraDevice.model as an attribute (dtype: text) while the core schema defines it as a link to DeviceModel. 
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:630: UserWarning: Schema conflict(s) detected in namespace 'ndx-franklab-novela': 
+ ndx-franklab-novela defines CameraDevice.model as an attribute (dtype: text) while the core schema defines it as a link to DeviceModel. 
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:630: UserWarning: Schema conflict(s) detected in namespace 'ndx-franklab-novela': 
+ ndx-franklab-novela defines CameraDevice.model as an attribute (dtype: text) while the core schema defines it as a link to DeviceModel. 
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:630: UserWarning: Schema conflict(s) detected in namespace 'ndx-franklab-novela': 
+ ndx-franklab-novela defines CameraDevice.model as an attribute (dtype: text) while the core schema defines it as a link to DeviceModel. 
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1630: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "unknown2" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1630: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "unknown" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1630: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "unknown2" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1630: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "unknown" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1630: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "unknown2" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1630: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "unknown" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1630: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "unknown2" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1630: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "unknown" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1630: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "unknown2" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1630: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "unknown" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1630: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "unknown2" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1630: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "unknown" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+2026-12-20 12:55:14,732 [    INFO] [1/120] sub-tonks/sub-tonks_ses-tonks-20211101_behavior+ecephys+image.nwb: failed
+2026-12-20 12:55:14,739 [    INFO] [2/120] sub-tonks/sub-tonks_ses-tonks-20211028_behavior+ecephys+image.nwb: failed
+2026-12-20 12:55:14,739 [    INFO] [3/120] sub-tonks/sub-tonks_ses-tonks-20211023_behavior+ecephys+image.nwb: failed
+2026-12-20 12:55:14,739 [    INFO] [4/120] sub-tonks/sub-tonks_ses-tonks-20211030_behavior+ecephys+image.nwb: failed
+2026-12-20 12:55:14,739 [    INFO] [5/120] sub-tonks/sub-tonks_ses-tonks-20211105_behavior+ecephys+image.nwb: failed
+2026-12-20 12:55:14,739 [    INFO] [6/120] sub-tonks/sub-tonks_ses-tonks-20211102_behavior+ecephys+image.nwb: failed
+2026-12-20 12:55:14,739 [    INFO] [7/120] sub-tonks/sub-tonks_ses-tonks-20211110_behavior+ecephys+image.nwb: failed
+2026-12-20 12:55:14,739 [    INFO] [8/120] sub-tonks/sub-tonks_ses-tonks-20211104_behavior+ecephys+image.nwb: failed
+2026-12-20 12:55:14,739 [    INFO] [9/120] sub-tonks/sub-tonks_ses-tonks-20211109_behavior+ecephys+image.nwb: failed
+2026-12-20 12:55:15,222 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.20-12.54.05Z-4025.log
+Error: A process in the process pool was terminated abruptly while the future was running or pending.
+dandi validate exited with 1
+dandi validate did not complete; no results are recorded.
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(error): /home/runner/work/001280/001280/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+action summary:
+  get (notneeded: 5)
+  run (error: 1)
+2026-12-20T12:55:19+0000 [INFO    ] con-duct: Summary:
+Exit Code: 1
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0: dandi validate (streaming) of Dandiset 001280 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001280 --output ./derivatives bash './code/run.sh' '.' '001280' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001280/draft/dandiset.yaml?versionId=h6fM2pGSP0c8ZIYJjKTESlObTNwYh0LO'
+Log files location: ./logs/duct_
+Wall Clock Time: 79.577 sec
+Memory Peak Usage (RSS): 15.0 GB
+Memory Average Usage (RSS): 4.8 GB
+Virtual Memory Peak Usage (VSZ): 2.2 TB
+Virtual Memory Average Usage (VSZ): 92.8 GB
+Memory Peak Percentage: 88.60%
+Memory Average Percentage: 27.79%
+CPU Peak Usage: 487.20%
+Average CPU Usage: 263.20%
+
+The run needed more than the 13.6 GiB of memory it may hold, so the kernel stopped 1 of its processes.
